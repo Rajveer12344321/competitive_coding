@@ -93,7 +93,7 @@ Output
 **Language:** C++  
 **Runtime:** 0.03 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T07:17:58.384Z  
+**Submitted:** 2026-12-24T07:25:11.217Z  
 
 ```cpp
 /*
