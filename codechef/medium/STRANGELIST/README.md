@@ -80,9 +80,9 @@ Output
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0.12 s  
+**Runtime:** 0.05 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T07:25:22.899Z  
+**Submitted:** 2026-12-24T08:26:15.165Z  
 
 ```cpp
 /*
