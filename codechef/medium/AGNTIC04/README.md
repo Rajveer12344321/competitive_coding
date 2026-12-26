@@ -121,11 +121,20 @@ Execution Status:
 **Language:** Python  
 **Runtime:** 0.00 s  
 **Memory:** 0  
-**Submitted:** 2026-12-26T05:08:38.126Z  
+**Submitted:** 2026-12-26T05:09:47.057Z  
 
 ```py
-if __name__ == "__main__":
-    main()
+import json
+import math
+
+
+class InterviewPreparationAgent:
+
+    DIFFICULTIES = ("easy", "medium", "hard")
+    MAX_STEPS = 5
+
+    def __init__(self, model=None, questions=None, resources=None):
+
 ```
 
 ---
